@@ -11,9 +11,6 @@ I work end to end — finding the problem, building the product, keeping it runn
 production, and figuring out the business around it. I'd rather own two things
 completely than contribute to ten.
 
-Most side projects die at eighty percent. The ones below are still online, still
-maintained, and still getting used.
-
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
