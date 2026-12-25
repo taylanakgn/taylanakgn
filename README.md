@@ -14,42 +14,6 @@ completely than contribute to ten.
 Most side projects die at eighty percent. The ones below are still online, still
 maintained, and still getting used.
 
----
-
-### Shipped
-
-**[Postaxy](https://postaxy.com)** — Social publishing for people who post across too
-many platforms. Write once, schedule everywhere, stop copy-pasting the same content into
-five different apps. 
-
-**[Shortsly](https://shortsly.com)** — Turns long-form video into short-form content.
-The editing work that eats twenty minutes per clip — cutting, captions, formatting for
-each platform — happens automatically. 
-
----
-
-### Building
-
-**ShadowBridge** — Mule account networks operate *between* banks. Each institution only
-sees its own fragment of the pattern, and data protection rules prevent them from
-comparing notes directly. ShadowBridge is a federated learning architecture where banks
-train a shared detection model without raw customer data ever leaving their perimeter.
-
-- **Why it matters:** directly relevant to AML/MASAK reporting obligations
-- **Hard part:** the approach needs two cooperating institutions to be real — I work
-  around it with a synthetic two-bank federated demo
-- **Status:** architecture done, demo running
-
----
-
-### Currently
-
-- Building **ShadowBridge**
-- Open to collaborating on **fintech, trade tech, and early-stage products**
-- Ask me about **international trade, fraud detection, or taking a product from idea to production**
-- Reach me at **taylan2001.is@gmail.com**
-
----
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
